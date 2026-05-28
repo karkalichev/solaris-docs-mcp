@@ -1,0 +1,31 @@
+[project]
+name = "solaris-mcp"
+version = "0.1.0"
+description = "Claude Desktop MCP server backed by pgvector for Solaris 11.4 docs."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "httpx>=0.27.0",
+  "beautifulsoup4>=4.12.0",
+  "lxml>=5.2.0",
+  "pyyaml>=6.0.2",
+  "pydantic>=2.7.0",
+  "psycopg[binary]>=3.2.0",
+  "rich>=13.7.0",
+  "tenacity>=8.3.0",
+  "mcp>=1.2.0",
+  "openai>=1.40.0",
+]
+
+[project.scripts]
+solaris-db = "solaris_mcp.db.cli:main"
+solaris-ingest = "solaris_mcp.ingest.cli:main"
+solaris-mcp = "solaris_mcp.mcp_server.main:main"
+
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/solaris_mcp"]
+

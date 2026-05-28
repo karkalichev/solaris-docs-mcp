@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: solaris_docs_pg
+    environment:
+      POSTGRES_USER: solaris
+      POSTGRES_PASSWORD: solaris
+      POSTGRES_DB: solaris_docs
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+volumes:
+  pgdata:
+

@@ -1,0 +1,25 @@
+- name: zfs
+  section: "8"
+  url: "https://docs.oracle.com/cd/E88353_01/html/E72487/zfs-8.html"
+- name: zpool
+  section: "8"
+  url: "https://docs.oracle.com/cd/E88353_01/html/E72487/zpool-8.html"
+- name: zdb
+  section: "8"
+  url: "https://docs.oracle.com/cd/E88353_01/html/E72487/zdb-8.html"
+- name: zfs_allow
+  section: "8"
+  url: "https://docs.oracle.com/cd/E88353_01/html/E72487/zfs-allow-8.html"
+- name: zfs_encrypt
+  section: "8"
+  url: "https://docs.oracle.com/cd/E88353_01/html/E72487/zfs-encrypt-8.html"
+- name: zfs_share
+  section: "8"
+  url: "https://docs.oracle.com/cd/E88353_01/html/E72487/zfs-share-8.html"
+- name: zstreamdump
+  section: "8"
+  url: "https://docs.oracle.com/cd/E88353_01/html/E72487/zstreamdump-8.html"
+- name: vfs_zfsacl
+  section: "8"
+  url: "https://docs.oracle.com/cd/E88353_01/html/E72487/vfs-zfsacl-8.html"
+
